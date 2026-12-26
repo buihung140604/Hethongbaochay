@@ -26,6 +26,5 @@ ESP32 DevKit (38 chân) + buzzer chủ động ở **GPIO 26**.
 Trang web hiển thị xác suất 3 lớp, thời gian suy luận, RAM trống và khối RAM liền lớn nhất.
 Ngưỡng cảnh báo (`IMG_TH_FIRE`, `IMG_TH_SMOKE`) nằm ở đầu `src/main.cpp`.
 
-## Giai đoạn 2 (chưa triển khai)
-Thêm cảm biến DHT22, MQ-2 và ESP32-CAM làm mô hình 2 tầng: cảm biến phát hiện nghi ngờ, AI ảnh xác minh.
-Bản code tham khảo nằm ở `phase2_sensors/main_with_sensors.cpp` (không được biên dịch).
+
+
